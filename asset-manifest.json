@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/cook-onboarding-ui/static/css/main.dafe0279.css",
+    "main.js": "/cook-onboarding-ui/static/js/main.3228cbed.js",
+    "static/js/453.b9b61edc.chunk.js": "/cook-onboarding-ui/static/js/453.b9b61edc.chunk.js",
+    "index.html": "/cook-onboarding-ui/index.html",
+    "main.dafe0279.css.map": "/cook-onboarding-ui/static/css/main.dafe0279.css.map",
+    "main.3228cbed.js.map": "/cook-onboarding-ui/static/js/main.3228cbed.js.map",
+    "453.b9b61edc.chunk.js.map": "/cook-onboarding-ui/static/js/453.b9b61edc.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.dafe0279.css",
+    "static/js/main.3228cbed.js"
+  ]
+}
